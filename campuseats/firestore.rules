@@ -8,6 +8,9 @@ service cloud.firestore {
     function vendorOwner(vendorId) {
       return get(/databases/$(database)/documents/vendors/$(vendorId)).data.ownerUid;
     }
+    function shopOwner(shopId) {
+      return signedIn() && get(/databases/$(database)/documents/vendors/$(shopId)).data.ownerUid == request.auth.uid;
+    }
 
     match /users/{uid} {
       allow read: if isUser(uid) || isAdmin();
@@ -36,18 +39,15 @@ service cloud.firestore {
       allow read: if signedIn() && (resource.data.studentUid == request.auth.uid
         || resource.data.vendorOwnerUid == request.auth.uid || isAdmin());
 
-      // TODO 4 (create): student creates their own order with status 'Received' and valid vendorOwnerUid
       allow create: if signedIn()
         && request.resource.data.studentUid == request.auth.uid
         && request.resource.data.status == 'Received'
         && request.resource.data.vendorOwnerUid == vendorOwner(request.resource.data.vendorId);
 
-      // TODO 5 (update): vendor updates ONLY the status field on their own shop's order
       allow update: if signedIn()
         && resource.data.vendorOwnerUid == request.auth.uid
         && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status']);
 
-      // TODO 6 (update & delete): student edits pickupTime or cancels ONLY while status is 'Received'
       allow update: if signedIn()
         && resource.data.studentUid == request.auth.uid
         && resource.data.status == 'Received'
@@ -56,11 +56,6 @@ service cloud.firestore {
       allow delete: if signedIn()
         && resource.data.studentUid == request.auth.uid
         && resource.data.status == 'Received';
-    }
-
-    // Personal feature (Digit 9 - Recently viewed): only that user can read and write their own document
-    match /recent/{uid} {
-      allow read, write: if isUser(uid);
     }
   }
 }
