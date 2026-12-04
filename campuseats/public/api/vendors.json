@@ -254,6 +254,49 @@
         "name": "White Coffee",
         "description": "Tastes great when crafted with love. A cup of white coffee undergoes a unique low-temperature roasting method with an extended duration, resulting in a superior flavour profile.",
         "price": 2.5,
+    "id": "2415077-kenny-hills",
+    "name": "Kenny Hills Bakers",
+    "location": "IIUM Gombak Campus",
+    "openHours": "10:00 am - 10:00 pm",
+    "isOpen": true,
+    "menu": [
+      {
+        "id": "2415077-m1",
+        "name": "Tiramisu Cake",
+        "description": "traditionally made with espresso-soaked ladyfingers and mascarpone cream",
+        "price": 19.5,
+        "category": "Dessert",
+        "available": true
+      },
+      {
+        "id": "2415077-m2",
+        "name": "Peach Struddle",
+        "description": "a sweet, fruit-filled pastry featuring a contrast of crisp, buttery layers and a tender, juicy peach center",
+        "price": 16.9,
+        "category": "Dessert",
+        "available": true
+      },
+      {
+        "id": "2415077-m3",
+        "name": "Watermelon Strawberry",
+        "description": "popular dual-fruit flavor combination ",
+        "price": 10.5,
+        "category": "Drinks",
+        "available": false
+      },
+      {
+        "id": "2415077-m4",
+        "name": "Chocolate Cake",
+        "description": "Chocolate sponge cake with chocolate cream",
+        "price": 18.5,
+        "category": "Dessert",
+        "available": true
+      },
+      {
+        "id": "2415077-m5",
+        "name": "Iced Latte",
+        "description": "Espresso served with milk and ice",
+        "price": 12,
         "category": "Drinks",
         "available": true
       },
@@ -271,6 +314,27 @@
         "description": "Refreshing iced lemon tea topped with specially made lemon tea ice cubes that float on top.",
         "price": 2,
         "category": "Drinks",
+        "id": "2415077-m6",
+        "name": "Lemon Tea",
+        "description": "Tea served with lemon and ice",
+        "price": 8.5,
+        "category": "Drinks",
+        "available": true
+      },
+      {
+        "id": "2415077-m7",
+        "name": "Chicken Sandwich",
+        "description": "Chicken with lettuce and tomato in toasted bread",
+        "price": 18,
+        "category": "Meals",
+        "available": true
+      },
+      {
+        "id": "2415077-m8",
+        "name": "Mushroom Pasta",
+        "description": "Pasta with mushrooms in a creamy sauce",
+        "price": 24,
+        "category": "Meals",
         "available": true
       }
     ]
