@@ -1,0 +1,203 @@
+[
+  {
+    "id": "2415719-fariss-cafe",
+    "name": "Yiss Cafe",
+    "location": "Mahallah Faruq, Block F",
+    "openHours": "7:00 am - 10:00 pm",
+    "isOpen": true,
+    "menu": [
+      {
+        "id": "2415719-my-1",
+        "name": "Nasi Ayam Gepuk",
+        "description": "Smashed fried chicken with sambal and rice",
+        "price": 7.5,
+        "category": "Rice",
+        "available": true
+      },
+      {
+        "id": "2415719-my-4",
+        "name": "Nasi Goreng Kampung",
+        "description": "Traditional village-style fried rice",
+        "price": 6.5,
+        "category": "Rice",
+        "available": true
+      },
+      {
+        "id": "2415719-my-5",
+        "name": "Nasi Lemak Ayam Goreng",
+        "description": "Coconut milk rice with fried chicken",
+        "price": 8.0,
+        "category": "Rice",
+        "available": true
+      },
+      {
+        "id": "2415719-my-9",
+        "name": "Nasi Goreng Cina",
+        "description": "Chinese-style non-spicy fried rice",
+        "price": 6.0,
+        "category": "Rice",
+        "available": true
+      },
+      {
+        "id": "2415719-my-10",
+        "name": "Nasi Goreng Pattaya",
+        "description": "Fried rice wrapped in a thin omelette",
+        "price": 7.5,
+        "category": "Rice",
+        "available": true
+      },
+      {
+        "id": "2415719-my-11",
+        "name": "Nasi Paprik Ayam",
+        "description": "White rice with spicy chicken paprik stir-fry",
+        "price": 8.5,
+        "category": "Rice",
+        "available": true
+      },
+      {
+        "id": "2415719-my-12",
+        "name": "Nasi Kerabu",
+        "description": "Blue herb rice with fried chicken and crackers",
+        "price": 9.0,
+        "category": "Rice",
+        "available": true
+      },
+      {
+        "id": "2415719-my-13",
+        "name": "Nasi Goreng Seafood",
+        "description": "Fried rice with prawns and squid",
+        "price": 9.5,
+        "category": "Rice",
+        "available": true
+      },
+      {
+        "id": "2415719-my-2",
+        "name": "Roti Nan Cheese",
+        "description": "Nan bread with cheese",
+        "price": 6.0,
+        "category": "Bread",
+        "available": true
+      },
+      {
+        "id": "2415719-my-6",
+        "name": "Roti Canai",
+        "description": "Classic flatbread served with dhal",
+        "price": 1.5,
+        "category": "Bread",
+        "available": true
+      },
+      {
+        "id": "2415719-my-14",
+        "name": "Roti Telur",
+        "description": "Flatbread folded with beaten egg and onion",
+        "price": 2.5,
+        "category": "Bread",
+        "available": true
+      },
+      {
+        "id": "2415719-my-15",
+        "name": "Roti Boom",
+        "description": "Smaller, thicker, and sweeter flatbread",
+        "price": 3.0,
+        "category": "Bread",
+        "available": true
+      },
+      {
+        "id": "2415719-my-16",
+        "name": "Murtabak Ayam",
+        "description": "Stuffed pancake with minced chicken and egg",
+        "price": 6.0,
+        "category": "Bread",
+        "available": true
+      },
+      {
+        "id": "2415719-my-17",
+        "name": "Roti Tisu",
+        "description": "Paper-thin, crispy, tall flatbread coated with sugar",
+        "price": 4.0,
+        "category": "Bread",
+        "available": true
+      },
+      {
+        "id": "2415719-my-18",
+        "name": "Roti Bakar Kaya",
+        "description": "Toasted bread with kaya and butter",
+        "price": 2.5,
+        "category": "Bread",
+        "available": true
+      },
+      {
+        "id": "2415719-my-19",
+        "name": "Roti Nan Garlic",
+        "description": "Nan bread topped with minced garlic and butter",
+        "price": 5.0,
+        "category": "Bread",
+        "available": true
+      },
+      {
+        "id": "2415719-my-3",
+        "name": "Air Teh O Ais",
+        "description": "Iced Tea",
+        "price": 2.5,
+        "category": "Drinks",
+        "available": false
+      },
+      {
+        "id": "2415719-my-7",
+        "name": "Milo Ais",
+        "description": "Iced chocolate malt drink",
+        "price": 3.0,
+        "category": "Drinks",
+        "available": true
+      },
+      {
+        "id": "2415719-my-8",
+        "name": "Teh Tarik",
+        "description": "Hot pulled milk tea",
+        "price": 2.0,
+        "category": "Drinks",
+        "available": true
+      },
+      {
+        "id": "2415719-my-20",
+        "name": "Sirap Limau",
+        "description": "Rose syrup iced drink with lime",
+        "price": 2.0,
+        "category": "Drinks",
+        "available": true
+      },
+      {
+        "id": "2415719-my-21",
+        "name": "Nescafe Ais",
+        "description": "Iced milky coffee",
+        "price": 3.0,
+        "category": "Drinks",
+        "available": true
+      },
+      {
+        "id": "2415719-my-22",
+        "name": "Kopi O Panas",
+        "description": "Hot black coffee with sugar",
+        "price": 2.0,
+        "category": "Drinks",
+        "available": true
+      },
+      {
+        "id": "2415719-my-23",
+        "name": "Jus Epal",
+        "description": "Freshly squeezed apple juice",
+        "price": 4.0,
+        "category": "Drinks",
+        "available": true
+      },
+      {
+        "id": "2415719-my-24",
+        "name": "Limau Asam Boi",
+        "description": "Iced lime juice with salted dried plum",
+        "price": 2.5,
+        "category": "Drinks",
+        "available": true
+      }
+    ]
+  }
+]
