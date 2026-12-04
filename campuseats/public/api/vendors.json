@@ -199,5 +199,80 @@
         "available": true
       }
     ]
+  },
+  {
+    "id": "2418085-serambi-barakah-restaurant",
+    "name": "Serambi Barakah Restaurant",
+    "location": "Mahallah Faruq, Block F",
+    "openHours": "8:00 am - 10:00 pm",
+    "isOpen": true,
+    "menu": [
+      {
+        "id": "2418085-m1",
+        "name": "Nasi Lemak Ayam",
+        "description": "The combination of Fried Chicken, Egg, Homemade Sambal and Aromatic Pandan Steamed Rice infused with 8 types of spices.",
+        "price": 6,
+        "category": "Rice",
+        "available": true
+      },
+      {
+        "id": "2418085-m2",
+        "name": "Kampung Fried Rice",
+        "description": "A delicious Serambi Barakah signature dish! Paired with fresh prawns and egg.",
+        "price": 5,
+        "category": "Rice",
+        "available": true,
+        "special": true,
+        "specialEndsAt": "22:00"
+      },
+      {
+        "id": "2418085-m3",
+        "name": "Prawn Mee",
+        "description": "Aromatic flavourful prawn broth. Freshly prepared prawn & chicken bones simmered gently for 5 hours.",
+        "price": 5.5,
+        "category": "Noodle",
+        "available": true
+      },
+      {
+        "id": "2418085-m4",
+        "name": "Soup Pan Mee",
+        "description": "High quality anchovies and chicken bones are slow-simmered together for hours, creating milky-white broth that is rich in aroma.",
+        "price": 6.5,
+        "category": "Noodle",
+        "available": false
+      },
+      {
+        "id": "2418085-m5",
+        "name": "Mee Goreng Mamak",
+        "description": "A popular hometown delicacy features a variety of ingredients such as egg slices, fish cakes, tofu puffs, and vegetables stir fried with noodles.",
+        "price": 5,
+        "category": "Noodle",
+        "available": true
+      },
+      {
+        "id": "2418085-m6",
+        "name": "White Coffee",
+        "description": "Tastes great when crafted with love. A cup of white coffee undergoes a unique low-temperature roasting method with an extended duration, resulting in a superior flavour profile.",
+        "price": 2.5,
+        "category": "Drinks",
+        "available": true
+      },
+      {
+        "id": "2418085-m7",
+        "name": "Milo Dinosaur",
+        "description": "A rich, icy Milo drink generously topped with a thick layer of Milo powder. A favourite among the both kids and adults.",
+        "price": 4,
+        "category": "Drinks",
+        "available": false
+      },
+      {
+        "id": "2418085-m8",
+        "name": "Iced Lemon Tea",
+        "description": "Refreshing iced lemon tea topped with specially made lemon tea ice cubes that float on top.",
+        "price": 2,
+        "category": "Drinks",
+        "available": true
+      }
+    ]
   }
 ]
