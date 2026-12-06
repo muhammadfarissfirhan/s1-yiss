@@ -3,6 +3,7 @@ import { useVendor } from "../hooks/useVendor.js";
 import { useRecentlyViewed } from "../hooks/useRecentlyViewed.js";
 import MenuList from "../components/MenuList.jsx";
 import { Loading, ErrorMessage } from "../components/Status.jsx";
+import RatingsReviews from "../features/ratings-reviews/RatingsReviews.jsx";
 
 function VendorPage() {
   const { id } = useParams();
@@ -38,6 +39,7 @@ function VendorPage() {
         {vendor.location} · {vendor.openHours}
       </p>
       <MenuList items={items} onView={addItem} />
+      <RatingsReviews vendorId={id} />
     </section>
   );
 }
