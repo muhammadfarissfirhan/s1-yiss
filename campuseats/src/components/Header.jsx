@@ -8,10 +8,10 @@ function Header() {
   const navigate = useNavigate();
 
   async function handleLogout() {
-    // Clear the recently viewed items for this specific user
     if (user) {
       localStorage.removeItem("ce-recent-" + user.uid);
       localStorage.removeItem("ce-recent-vendors-" + user.uid);
+      localStorage.removeItem("campuseats_favs_" + user.uid);
     }
 
     await logout();

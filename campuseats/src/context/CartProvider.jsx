@@ -60,13 +60,7 @@ function CartProvider({ children }) {
     clearCart,
   };
 
-  return (
-    <CartContext.Provider
-      value={{ cart, total, addToCart, changeQty, removeFromCart, clearCart }}
-    >
-      {children}
-    </CartContext.Provider>
-  );
+  return <CartContext.Provider value={value}>{children}</CartContext.Provider>;
 }
 
 export default CartProvider;
