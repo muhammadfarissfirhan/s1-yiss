@@ -1,7 +1,13 @@
 import MenuItemCard from "./MenuItemCard.jsx";
 import { useCart } from "../hooks/useCart.js";
 
-function MenuList({ items, onView }) {
+function MenuList({
+  items,
+  onView,
+  user = null,
+  vendor = null,
+  isFavItem = null,
+}) {
   const { addToCart } = useCart();
 
   if (items.length === 0) {
@@ -16,6 +22,9 @@ function MenuList({ items, onView }) {
           item={item}
           onAdd={addToCart}
           onView={onView}
+          user={user}
+          vendor={vendor}
+          isFav={isFavItem ? isFavItem(item.id) : false}
         />
       ))}
     </div>

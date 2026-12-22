@@ -12,11 +12,16 @@ service cloud.firestore {
       return signedIn() && get(/databases/$(database)/documents/vendors/$(shopId)).data.ownerUid == request.auth.uid;
     }
 
-    match /users/{uid} {
+     match /users/{uid} {
       allow read: if isUser(uid) || isAdmin();
       allow create: if isUser(uid) && request.resource.data.role == 'student';
       allow update: if isAdmin() || (isUser(uid) && request.resource.data.role == resource.data.role);
       allow delete: if isAdmin();
+
+      // Favourites (2415719): each user can only read and write their own saved items
+      match /favourites/{favId} {
+        allow read, write: if isUser(uid);
+      }
     }
 
     match /vendors/{vendorId} {
